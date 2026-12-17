@@ -2,9 +2,9 @@
 
 The original Lightboard reading layout and typography, with its page banner and compact navigation.
 
-![Original Lightboard screenshot](screenshot.png)
+![Lightboard running on WordPress 7.2](docs/restored.png)
 
-[See the restored theme running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.png)
 
 ## Install
 
