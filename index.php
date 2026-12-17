@@ -1,44 +1,58 @@
 <?php get_header(); ?>
-<div class="shell layout">
+    <header class="jumbotron">
+      <div class="container">
+          <a href="<?php echo esc_url( home_url() ); ?>"><h1><?php bloginfo('name'); ?></h1></a>
+        <p><?php bloginfo('description'); ?></p>
+      </div>
+    </header>
 
-	<main id="main" tabindex="-1">
-		<?php if ( is_archive() ) : ?>
-			<header class="listing">
-				<?php the_archive_title( '<h1>', '</h1>' ); ?>
-				<?php the_archive_description(); ?>
-			</header>
-		<?php elseif ( is_search() ) : ?>
-			<h1 class="listing">
-				<?php
-				/* translators: %s: The visitor's search term. */
-				printf( esc_html__( 'Search results for: %s', 'lightboard' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
-				?>
-			</h1>
-		<?php elseif ( is_home() && ! is_front_page() ) : ?>
-			<h1 class="listing"><?php single_post_title(); ?></h1>
-		<?php endif; ?>
+    <div>
+    <?php if ( have_posts() ) : ?>
+      <?php while ( have_posts() ) : the_post(); ?>
+       <article class="container">
+          <div class="col-md-12">
+            <div class="col-md-2"></div>
+            <div class="col-md-8 title-wrapper">
+                <a href="<?php the_permalink() ?>"><h3 class="title"><?php the_title(); ?></h3></a>
+                <span class="date"><?php the_time('j F Y') ?></span>
+            </div>
+            <div class="col-md-2"></div>
+          </div>
+          <div class="col-md-2 tags">
+              <?php
+              if(get_the_tags()){
+                  esc_html_e( 'Tags', 'lightboard' );
+                          echo '<br>';
+                  the_tags('','، ','');
+              }
+              ?>
 
-		<?php if ( have_posts() ) : ?>
-			<div class="entries">
-				<?php while ( have_posts() ) : ?>
-					<?php the_post(); ?>
-					<?php get_template_part( 'entry' ); ?>
-					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
-						<?php comments_template(); ?>
-					<?php endif; ?>
-				<?php endwhile; ?>
-			</div>
-			<?php the_posts_pagination(); ?>
-		<?php else : ?>
-			<div class="empty">
-				<?php if ( is_404() ) : ?>
-					<h1><?php esc_html_e( 'Page not found', 'lightboard' ); ?></h1>
-				<?php endif; ?>
-				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'lightboard' ); ?></p>
-				<?php get_search_form(); ?>
-			</div>
-		<?php endif; ?>
-	</main>
+          </div>
+          <div class="col-md-8 content">
+                <?php the_content( esc_html__( 'Read more', 'lightboard' ) );
+                        wp_link_pages(); ?>
+          </div>
+          <div class="col-md-2 author">
+              <?php esc_html_e( 'Written by', 'lightboard' ); ?><br>
+              <?php the_author_posts_link(); ?>
+          </div>
+        </article>
+        <?php endwhile; ?>
+        <div class="container">
+            <div class="navigation" style="text-align: center;">
+                <?php posts_nav_link(' | ', __( 'Newer posts', 'lightboard' ), __( 'Older posts', 'lightboard' )); ?>
+            </div>
+        <?php else : ?>
+        <div class="row">
+          <span class="col-lg-8" id="no-post" >
+              <h2><?php esc_html_e( '404 — Page not found.', 'lightboard' ); ?></h2>
+              <span><?php esc_html_e( 'The content may have been removed. Try searching.', 'lightboard' ); ?></span>
+              <br><br><br><br>
+          </span>
+        </div>
+        </div>
+    <?php endif; ?>
+    </div>
 
-</div>
+
 <?php get_footer(); ?>

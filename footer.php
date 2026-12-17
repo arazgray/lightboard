@@ -1,10 +1,22 @@
-<footer class="site-footer">
-	<div class="shell">
-		<?php dynamic_sidebar( 'sidebar' ); ?>
-		<p><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
-			<span aria-hidden="true"> · </span><a href="<?php echo esc_url( get_feed_link() ); ?>"><?php esc_html_e( 'RSS feed', 'lightboard' ); ?></a></p>
-	</div>
-</footer>
-<?php wp_footer(); ?>
+    <footer class="bar">
+        <div class="container">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/logo-text.png" alt="Logo">
+              <p><?php bloginfo( 'name' ); ?> © <?php echo esc_html( wp_date( 'Y' ) ); ?> - تمامی حقوق محفوظ است.</p>
+              <ol>
+                  <li><a href="<?php bloginfo('url'); ?>/privacy"><?php esc_html_e( 'Privacy', 'lightboard' ); ?></a></li>
+                  <li><a href="<?php bloginfo('url'); ?>/terms"><?php esc_html_e( 'Terms of use', 'lightboard' ); ?></a></li>
+                  <li><a href="<?php bloginfo('url'); ?>/contactus"><?php esc_html_e( 'Contact us', 'lightboard' ); ?></a></li>
+              </ol>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+    <?php wp_footer(); ?>
 </body>
 </html>

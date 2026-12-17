@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T21:40:23+00:00\n"
-"Project-Id-Version: Lightboard 2.0.0\n"
+"POT-Creation-Date: 2026-12-17T04:25:24+00:00\n"
+"Project-Id-Version: Lightboard 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/lightboard\n"
 "X-Domain: lightboard\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css:7
-msgid "A bookish theme with a warm red banner, a slim navigation bar, and wide white margins."
+msgid "The original Lightboard classic WordPress theme."
 msgstr ""
 
 #. Author of the theme
@@ -39,54 +39,64 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: comments.php:12
-#: comments.php:14
-msgid "Comments"
-msgstr "دیدگاه‌ها"
+#: comments.php:15
+msgid "Your comment"
+msgstr "دیدگاه شما"
 
-#: entry.php:11
-msgid "Untitled"
-msgstr "بدون عنوان"
+#: footer.php:6
+msgid "Privacy"
+msgstr "حریم خصوصی"
 
-#: entry.php:35
-msgid "Continue reading"
-msgstr "ادامهٔ مطلب"
+#: footer.php:7
+msgid "Terms of use"
+msgstr "شرایط استفاده"
 
-#: footer.php:5
-msgid "RSS feed"
-msgstr "خوراک RSS"
+#: footer.php:8
+msgid "Contact us"
+msgstr "تماس با ما"
 
-#: functions.php:24
-#: header.php:12
-msgid "Primary navigation"
-msgstr "فهرست اصلی"
+#: functions.php:68
+msgid "Sidebar"
+msgstr "نوار کناری"
 
-#: functions.php:72
-msgid "Footer widgets"
-msgstr "ابزارک‌های پابرگ"
+#: index.php:24
+#: page.php:24
+#: single.php:24
+msgid "Tags"
+msgstr "برچسب‌ها"
 
-#: header.php:10
-msgid "Skip to content"
-msgstr "رفتن به محتوا"
+#: index.php:32
+#: page.php:32
+#: single.php:32
+msgid "Read more"
+msgstr "ادامه مطلب"
 
-#: header.php:14
-msgid "Home"
-msgstr "خانه"
+#: index.php:36
+#: page.php:36
+#: single.php:37
+msgid "Written by"
+msgstr "نوشته‌شده توسط"
 
-#: header.php:24
-msgid "RSS"
-msgstr "خوراک"
+#: index.php:43
+#: page.php:43
+#: single.php:44
+msgid "Newer posts"
+msgstr "نوشته‌های جدیدتر"
 
-#. translators: %s: The visitor's search term.
-#: index.php:14
-#, php-format
-msgid "Search results for: %s"
-msgstr "نتایج جست‌وجوی: %s"
+#: index.php:43
+#: page.php:43
+#: single.php:44
+msgid "Older posts"
+msgstr "نوشته‌های قدیمی‌تر"
 
-#: index.php:35
-msgid "Page not found"
-msgstr "صفحه پیدا نشد"
+#: index.php:48
+#: page.php:48
+#: single.php:49
+msgid "404 — Page not found."
+msgstr "خطای ۴۰۴ | چیزی پیدا نشد."
 
-#: index.php:37
-msgid "Nothing found. Try searching for something else."
-msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."
+#: index.php:49
+#: page.php:49
+#: single.php:50
+msgid "The content may have been removed. Try searching."
+msgstr "محتوای مورد نظر شما احتمالا حذف شده است. لطفا جستجو نمایید."

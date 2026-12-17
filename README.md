@@ -1,34 +1,28 @@
 # Lightboard
 
-A classic WordPress theme with a book-red banner, white reading space, and a slim menu.
+The original Lightboard reading layout and typography, with its page banner and compact navigation.
 
-![Lightboard with the original red banner and a white reading column](docs/home.png)
+![Lightboard running on WordPress 7.2](docs/restored.png)
 
-[Mobile home page](docs/mobile.png) · [Mobile article and comments](docs/post-mobile.png)
+[Original screenshot](docs/original-screenshot.png)
 
-## Setup
+## Install
 
-Download the repository ZIP. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**, then activate **Lightboard**. The theme was tested with WordPress 7.2 and PHP 8.5 and requires PHP 8.2 or later.
+Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme**. When upgrading, keep the `lightboard` directory name so WordPress retains the theme’s saved settings.
 
-If you are replacing an older installation, back up the site and keep the existing theme folder name. WordPress uses it to associate saved theme settings and menu assignments with the theme.
+Set a site name and tagline, then publish the pages you want in the navigation. Use a page for longer campaign or book information.
 
-Set the site name, tagline, logo, and site icon in WordPress. Set a short tagline for the banner and assign a menu. The original artwork is included. The **Footer widgets** area keeps the prior `sidebar` ID.
-
-Posts support categories, tags, featured images, and threaded comments. Use the block editor or the classic editor. If another plugin handles descriptions, you can disable the theme’s meta description with the `lightboard_meta_description` filter.
+Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/lightboard.pot`](languages/lightboard.pot).
 
 ## Demo
 
-Import [`demo/content.xml`](demo/content.xml) on a test site with **Tools → Import → WordPress**. Set the home page to **Your latest posts** and assign the sample pages to your primary menu.
+Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
 
-## Languages
+## Notes
 
-Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. The theme follows the site’s reading direction and translates interface labels. To add a language, start with [`languages/lightboard.pot`](languages/lightboard.pot). Translate your menu labels and content in WordPress.
+Daniel Yavari designed the original Shelfinfo theme in 2014; Araz Gray built it.
 
-## About this theme
-
-Daniel Yavari designed the original theme for the Shelfinfo project in 2014. Araz Gray built it and later published the theme.
-
-[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [MIT](LICENSE)
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
 
 ## More themes by Araz Gray
 
