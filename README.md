@@ -28,12 +28,24 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
+### Compatibility and original design
+
 - Restored the original banner artwork, typography, and article layout.
 - Kept the banner text within the viewport on narrow screens without resizing the desktop banner.
-- Updated post and page templates to use WordPress content functions, dynamic document titles, and core feed links.
-- Added the native comment form and threaded replies to single posts.
+- Updated the post and page templates for WordPress content, document titles, site icons, feed links, and native threaded comments. Styles and scripts load through WordPress.
+- Descriptions follow the current page, post, or taxonomy when there is one to show, and defer to supported SEO plugins.
 
-[Restoration PR #2](https://github.com/arazgray/lightboard/pull/2)
+### English and Persian
+
+- Aligned the logo and page menu to their language’s reading direction and mirrored the article metadata columns around the centered text.
+- Localized the tag separator and copyright line. Empty search and 404 layouts now fit the viewport.
+
+### Screenshots and packaging
+
+- Added English and Persian demo imports and captured both on WordPress 7.2 and PHP 8.5. The original screenshot remains in `docs/`.
+- Recorded Araz Gray’s author details, version, and requirements in `style.css`. The installable ZIP uses the `lightboard/` directory.
+
+[Restoration #2](https://github.com/arazgray/lightboard/pull/2) · [Bilingual demos #3](https://github.com/arazgray/lightboard/pull/3)
 
 ## Notes
 
