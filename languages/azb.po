@@ -1,0 +1,103 @@
+# Translations for lightboard.
+# Distributed under the same license as lightboard.
+msgid ""
+msgstr ""
+"Project-Id-Version: lightboard VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: azb\n"
+"Language-Team: azb <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr "آراز گری"
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "یوْرومونوز"
+
+#: footer.php:4
+msgid "All rights reserved."
+msgstr "بۆتون حوقوقلار ساخْلانؽلؽر."
+
+#: footer.php:6
+msgid "Privacy"
+msgstr "گیزلی‌لیک"
+
+#: footer.php:7
+msgid "Terms of use"
+msgstr "ایشلتمه شرط‌لری"
+
+#: footer.php:8
+msgid "Contact us"
+msgstr "بیزیم‌له باغلانؽن"
+
+#: functions.php:68
+msgid "Sidebar"
+msgstr "یان بؤلمه"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "تئم اۆچون دۆزگون بیر دیل سئچین."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "تئم آیارلارؽ"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "تئمین دیلی"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "وردپرئس سایتینین دیلینی ایشلت"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr "سایتین گؤرۆنن اۆزۆنۆ و یازؽ یؤنۆنۆ دییشیر. ایداره بؤلمه‌سی و یازؽلارؽنؽز دییشمیر."
+
+#: header.php:11
+msgid "Primary navigation"
+msgstr "آنا گئچید منوسو"
+
+#: header.php:13
+msgid "Home"
+msgstr "آنا صفحه"
+
+#: index.php:24 page.php:24 single.php:24
+msgid "Tags"
+msgstr "نیشانلار"
+
+#: index.php:32 page.php:32 single.php:32
+msgid "Read more"
+msgstr "داوامؽنؽ اوْخو"
+
+#: index.php:36 page.php:36 single.php:37
+msgid "Written by"
+msgstr "یازار"
+
+#: index.php:43 page.php:43 single.php:44
+msgid "Newer posts"
+msgstr "داها یئنی یازؽلار"
+
+#: index.php:43 page.php:43 single.php:44
+msgid "Older posts"
+msgstr "داها کؤهنه یازؽلار"
+
+#: index.php:49 page.php:49 single.php:50
+msgid "404 — Page not found."
+msgstr "۴۰۴ — صفحه تاپؽلمادؽ."
+
+#: index.php:50 page.php:50 single.php:51
+msgid "The content may have been removed. Try searching."
+msgstr "یازؽ سیلینمیش اوْلا بیلر. آختارؽن."

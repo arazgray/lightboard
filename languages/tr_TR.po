@@ -1,0 +1,105 @@
+# Translations for lightboard.
+# Distributed under the same license as lightboard.
+msgid ""
+msgstr ""
+"Project-Id-Version: lightboard VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: tr_TR\n"
+"Language-Team: tr_TR <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr "Araz Gray"
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "Yorumunuz"
+
+#: footer.php:4
+msgid "All rights reserved."
+msgstr "Tüm hakları saklıdır."
+
+#: footer.php:6
+msgid "Privacy"
+msgstr "Gizlilik"
+
+#: footer.php:7
+msgid "Terms of use"
+msgstr "Kullanım koşulları"
+
+#: footer.php:8
+msgid "Contact us"
+msgstr "Bize ulaşın"
+
+#: functions.php:68
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "Geçerli bir tema dili seçin."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "Tema ayarları"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "Tema dili"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "WordPress site dilini kullan"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr ""
+"Sitenin ziyaretçilere görünen arayüzünü ve yazı yönünü değiştirir. Yönetim paneli ve "
+"içerikleriniz değişmez."
+
+#: header.php:11
+msgid "Primary navigation"
+msgstr "Ana gezinme menüsü"
+
+#: header.php:13
+msgid "Home"
+msgstr "Ana sayfa"
+
+#: index.php:24 page.php:24 single.php:24
+msgid "Tags"
+msgstr "Etiketler"
+
+#: index.php:32 page.php:32 single.php:32
+msgid "Read more"
+msgstr "Devamını oku"
+
+#: index.php:36 page.php:36 single.php:37
+msgid "Written by"
+msgstr "Yazar"
+
+#: index.php:43 page.php:43 single.php:44
+msgid "Newer posts"
+msgstr "Daha yeni yazılar"
+
+#: index.php:43 page.php:43 single.php:44
+msgid "Older posts"
+msgstr "Daha eski yazılar"
+
+#: index.php:49 page.php:49 single.php:50
+msgid "404 — Page not found."
+msgstr "404 — Sayfa bulunamadı."
+
+#: index.php:50 page.php:50 single.php:51
+msgid "The content may have been removed. Try searching."
+msgstr "İçerik kaldırılmış olabilir. Aramayı deneyin."

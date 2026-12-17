@@ -8,10 +8,9 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T06:37:09+00:00\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
 "Project-Id-Version: Lightboard 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/lightboard\n"
-"X-Domain: lightboard\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
@@ -59,8 +58,28 @@ msgstr ""
 msgid "Contact us"
 msgstr ""
 
-#: functions.php:65
+#: functions.php:68
 msgid "Sidebar"
+msgstr ""
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr ""
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr ""
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr ""
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr ""
+
+#: functions/theme-language.php:89
+msgid "Changes the public theme interface and text direction. The dashboard and your content are not changed."
 msgstr ""
 
 #: header.php:11
