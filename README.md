@@ -2,7 +2,15 @@
 
 The original Lightboard reading layout and typography, with its page banner and compact navigation.
 
-![Lightboard running on WordPress 7.2](docs/restored.png)
+## Screenshots
+
+### English (LTR)
+
+![Lightboard in English on WordPress 7.2](docs/restored-en.png)
+
+### فارسی (RTL)
+
+![Lightboard in Persian on WordPress 7.2](docs/restored.png)
 
 [Original screenshot](docs/original-screenshot.png)
 
@@ -16,7 +24,16 @@ Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **ف�
 
 ## Demo
 
-Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content-en.xml) or [فارسی](demo/content.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language** and choose **Your latest posts** under **Settings → Reading**.
+
+## WordPress 7.2 changes
+
+- Restored the original banner artwork, typography, and article layout.
+- Kept the banner text within the viewport on narrow screens without resizing the desktop banner.
+- Updated post and page templates to use WordPress content functions, dynamic document titles, and core feed links.
+- Added the native comment form and threaded replies to single posts.
+
+[Restoration PR #2](https://github.com/arazgray/lightboard/pull/2)
 
 ## Notes
 
