@@ -1,7 +1,7 @@
 <?php get_header(); ?>
     <header class="jumbotron">
         <div class="container">
-            <a href="<?php bloginfo('home'); ?>"><h1><?php the_title(); ?></h1></a>
+            <a href="<?php echo esc_url( home_url() ); ?>"><h1><?php the_title(); ?></h1></a>
             <p><?php the_author(); ?></p>
         </div>
     </header>
@@ -21,31 +21,33 @@
                     <div class="col-md-2 tags">
                         <?php
                         if(get_the_tags()){
-                            echo "برچسب‌ها <br>";
+                            esc_html_e( 'Tags', 'lightboard' );
+                          echo '<br>';
                             the_tags('','، ','');
                         }
                         ?>
 
                     </div>
                     <div class="col-md-8 content">
-                        <?php the_content('Read More'); ?>
+                        <?php the_content( esc_html__( 'Read more', 'lightboard' ) );
+                        wp_link_pages(); ?>
                         <?php comments_template(); ?>
                     </div>
                     <div class="col-md-2 author">
-                        نوشته‌شده توسط<br>
+                        <?php esc_html_e( 'Written by', 'lightboard' ); ?><br>
                         <?php the_author_posts_link(); ?>
                     </div>
                 </article>
             <?php endwhile; ?>
             <div class="container">
             <div class="navigation" style="text-align: center;">
-                <?php posts_nav_link(' | ', 'نوشته‌های جدیدتر', 'نوشته‌های قدیمی‌تر'); ?>
+                <?php posts_nav_link(' | ', __( 'Newer posts', 'lightboard' ), __( 'Older posts', 'lightboard' )); ?>
             </div>
         <?php else : ?>
             <div class="row">
           <span class="col-lg-8" id="no-post" >
-              <h2>خطای ۴۰۴ | چیزی پیدا نشد.</h2>
-              <span>محتوای مورد نظر شما احتمالا حذف شده است. لطفا جستجو نمایید.</span>
+              <h2><?php esc_html_e( '404 — Page not found.', 'lightboard' ); ?></h2>
+              <span><?php esc_html_e( 'The content may have been removed. Try searching.', 'lightboard' ); ?></span>
               <br><br><br><br>
           </span>
             </div>
@@ -54,5 +56,4 @@
     </div>
 
 
-<?php wp_footer(); ?>
 <?php get_footer(); ?>

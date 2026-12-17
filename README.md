@@ -1,28 +1,29 @@
 # Lightboard
-Lightboard is a free, light, modern, responsive and Open-Source wordpress theme
 
-![Screenshot](screenshot.png)
+The original Lightboard reading layout and typography, with its page banner and compact navigation.
 
-## How to Download
-This is a old-school project and still have some bugs, Use it by your own risk or if you're a developer and can fix this bugs by yourself.
+![Original Lightboard screenshot](screenshot.png)
 
-Checkout releases page https://github.com/arazgholami/lightboard/releases
+[See the restored theme running on WordPress 7.2](docs/restored.png)
 
-## Contribution
-Any contribution are welcome.
+## Install
 
-## Authors
-Back to 2014, this theme designed by Daniel Yavari for Shelfinfo project (RIP). And it's coded by me as front-end developer of team. So after 4 years, I decided to publish theme as a open-srouce project.
+Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme**. When upgrading, keep the `lightboard` directory name so WordPress retains the theme’s saved settings.
 
-Araz Gholami <https://arazgholami.com>
+Set a site name and tagline, then publish the pages you want in the navigation. Use a page for longer campaign or book information.
 
-## License
-Lightboard is licensed under The MIT License. Which means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the final products. But you always need to state that Araz Gholami is the original author of this theme.
+Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/lightboard.pot`](languages/lightboard.pot).
 
-## Contact
-Araz Gholami contact@arazgholami.com 
+## Demo
 
-## Changelogs
-### v0.1
-- Minimal, Moden and Responsive Layout
-- Minimum size & minimum HTTP request
+Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+
+## Notes
+
+Daniel Yavari designed the original Shelfinfo theme in 2014; Araz Gray built it.
+
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
+
+## More themes by Araz Gray
+
+[Rebellion](https://github.com/arazgray/rebellion) · [Nihil](https://github.com/arazgray/nihil) · [Tips](https://github.com/arazgray/tips) · [Grayboy](https://github.com/arazgray/grayboy) · [DoNext](https://github.com/arazgray/donext) · [Notepad](https://github.com/arazgray/notepad) · [ClassicWeb](https://github.com/arazgray/classicweb)
