@@ -8,14 +8,14 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
-    <nav class="navbar-fixed-top" role="navigation">
+    <nav class="navbar-fixed-top" aria-label="<?php esc_attr_e( 'Primary navigation', 'lightboard' ); ?>">
        <div class="container">
-          <a class="pull-right navbar-brand" href="<?php echo esc_url( home_url() ); ?>">
+          <a class="navbar-brand" href="<?php echo esc_url( home_url() ); ?>" aria-label="<?php esc_attr_e( 'Home', 'lightboard' ); ?>">
 
             <h1><?php bloginfo( 'name' ); ?></h1>
             <img src="<?php echo get_template_directory_uri(); ?>/img/logo-text.png" alt="Logo" id="navlogo">
           </a>
-          <ol class="pull-left">
+          <ol class="page-menu">
               <?php
                   wp_list_pages(array(
                       'link_after'   => '',

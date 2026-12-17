@@ -22,13 +22,10 @@ function lightboard_assets() {
     wp_enqueue_style( 'lightboard-font-awesome', $uri . 'css/font-awesome.min.css', $dependencies, $version );
     $dependencies = array( 'lightboard-font-awesome' );
     wp_enqueue_style( 'lightboard', $uri . 'style.css', $dependencies, $version );
-    wp_add_inline_style( 'lightboard', '@media(max-width:767px){.jumbotron a,.jumbotron p{max-width:100%}}' );
-    if ( ! is_rtl() ) {
-        wp_add_inline_style( 'lightboard', 'article,.bar p,.bar ol li{direction:ltr;text-align:left}' );
-    }
+    wp_enqueue_style( 'lightboard-layout', $uri . 'css/layout.css', array( 'lightboard' ), $version );
 
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'lightboard-child', get_stylesheet_uri(), array( 'lightboard' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'lightboard-child', get_stylesheet_uri(), array( 'lightboard-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );

@@ -1,0 +1,30 @@
+nav .navbar-brand { float: inline-start; }
+nav .page-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-inline-start: 0;
+}
+nav .page-menu li { float: none; }
+
+article, .bar p, .bar ol li {
+    direction: inherit;
+    text-align: start;
+}
+article .content { padding-inline: 40px 10px; }
+.bar p { margin-inline: 0 50px; }
+.bar ol { padding-inline-start: 0; }
+.bar ol li { margin-inline: 0 5px; }
+.content-comments :is(input:not([type="checkbox"]), textarea) { max-inline-size: 100%; }
+article :is(pre, .wp-block-table) { overflow-x: auto; }
+
+@media (min-width: 992px) {
+    html[dir="rtl"] article.container :is(.col-md-12, .col-md-2, .col-md-8) { float: right; }
+}
+
+@media (max-width: 767px) {
+    .jumbotron a, .jumbotron p { max-width: 100%; }
+    .jumbotron h1 { overflow-wrap: anywhere; }
+    .bar p { margin-inline: 0; }
+    article .content { padding-inline: 15px; }
+}

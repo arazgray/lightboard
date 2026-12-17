@@ -23,7 +23,7 @@
                         if(get_the_tags()){
                             esc_html_e( 'Tags', 'lightboard' );
                           echo '<br>';
-                            the_tags('','، ','');
+                            the_tags( '', is_rtl() ? '، ' : ', ', '' );
                         }
                         ?>
 
@@ -43,14 +43,14 @@
             <div class="navigation" style="text-align: center;">
                 <?php posts_nav_link(' | ', __( 'Newer posts', 'lightboard' ), __( 'Older posts', 'lightboard' )); ?>
             </div>
+            </div>
         <?php else : ?>
-            <div class="row">
+            <div class="container">
           <span class="col-lg-8" id="no-post" >
               <h2><?php esc_html_e( '404 — Page not found.', 'lightboard' ); ?></h2>
               <span><?php esc_html_e( 'The content may have been removed. Try searching.', 'lightboard' ); ?></span>
               <br><br><br><br>
           </span>
-            </div>
             </div>
         <?php endif; ?>
     </div>
